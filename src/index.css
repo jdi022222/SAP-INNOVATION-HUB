@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, -apple-system, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom CSS to inject signature Apple styles */
+:root {
+  --apple-blue: #0066cc;
+  --apple-focus-blue: #0071e3;
+  --apple-sky-blue: #2997ff;
+  --apple-ink: #1d1d1f;
+  --apple-parchment: #f5f5f7;
+  --apple-pearl: #fafafc;
+  --apple-tile-1: #272729;
+  --apple-tile-2: #2a2a2c;
+  --apple-tile-3: #252527;
+  --apple-black: #000000;
+  --apple-divider: #e0e0e0;
+}
+
+/* Apple Display Tight Trackings */
+.apple-tight-hero {
+  letter-spacing: -0.02em;
+  line-height: 1.07;
+}
+
+.apple-tight-display {
+  letter-spacing: -0.015em;
+  line-height: 1.14;
+}
+
+/* Custom Scroll sync styling */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 120, 0.3);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 120, 120, 0.5);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ABAP Assistant",
+  "description": "Legacy ABAP 코드를 S/4HANA 표준 및 Clean Core 아키텍처에 맞게 자동 분석·리팩토링해 주는 웹 기반 AI 어시스턴트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
